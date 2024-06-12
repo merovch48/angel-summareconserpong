@@ -1,0 +1,52 @@
+.feature {
+  @media (max-width: 768px){
+    visibility: hidden;
+    width: 0%;
+  }
+
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: -100px;
+    padding: 20px;
+
+    .icon {
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      width: 970px;
+      background-color: #ffffff;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 0 5px 0;
+      @media (max-width: 768px) {
+        flex-direction: column;
+        margin-bottom: 20px;
+      }
+      .security {
+        flex-direction: column;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        margin-right: 50px;
+        margin-left: 50px;
+        @media (max-width: 768px) {
+          flex-direction: row;
+          width: 100%;
+        }
+        .des-security {
+          padding-top: 15px;
+          font-size: 25px;
+          color: #334442;
+          font-weight: 600;
+          font-family: "Roboto", sans-serif;
+          @media (max-width: 768px) {
+            margin-left: 30px;
+            width: 100%;
+          }
+        }
+      }
+    }
+  }

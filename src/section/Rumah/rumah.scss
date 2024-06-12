@@ -1,0 +1,35 @@
+.rumah{
+    @media (max-width: 768px){
+        margin-top: 135px;
+    }
+    .container-header1{
+        justify-content: center;
+        margin-top: 4%;
+        font-size: 50px;
+        font-family: 'Poppins';
+        font-weight: 600;
+        text-align: center;
+        color: #334442;
+        @media (max-width: 768px){
+            margin-top: -15%;
+            font-size: 36px;
+        }
+    }
+    .Judul{
+        justify-content: center;
+        margin-top: 1%;
+        font-size: 40px;
+        font-family: 'Poppins' sans-serif;
+        font-weight: 600;
+        text-align: center;
+        color: #334442;
+        @media (max-width: 768px){
+            //margin-top: -15%;
+            font-size: 24px;
+        }
+    }
+    .rumah-card{
+        @media (max-width: 768px){
+            margin-top: -15%;}
+    }
+}

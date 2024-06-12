@@ -1,0 +1,44 @@
+.container-about{
+    width: 100%;
+    display: flex;
+    margin-top: 3%;
+    @media (max-width: 768px){
+        flex-direction: column;
+        width: 100%;
+        margin-top: -150px;
+    }
+    .logo-about {
+        width: 50%;
+        display: flex;
+            align-items: center;
+            justify-content: center;
+            @media (max-width: 768px){
+                width: 100%;
+                
+            }
+        .gambar-logo{
+            width: 50%;
+        }
+    }
+    .container-deskripsi {
+        width: 50%;
+        @media (max-width: 768px){
+            width: 100%;
+            margin-top: 50px;
+            display: flex;
+            justify-content: center;
+
+        }
+        .deskripsi-about {
+            width: 75%;
+            text-align: center;
+            align-items: center;
+            color: #7A7A7A;
+            @media (max-width: 768px){
+                width: 80%;
+                text-align: center;
+            }
+        }
+    }
+
+}
