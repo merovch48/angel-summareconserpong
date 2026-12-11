@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.surroundingarea {
+    background: transparent;
+    padding-bottom: 20px;
+    margin-top: 30px;
+    @media (max-width: 768px) {
+        
+      }
+      
+    .container-surrounding {
+        width: 100%;
+        background: transparent;
+        @media (max-width: 768px) {
+        }
+        .judul-surrounding {
+            width: 100%;
+            display: flex;
+            align-content: center;
+            justify-content: center;
+            background: transparent;
+            @media (max-width: 768px) {
+              }
+
+            //margin-bottom: 2%;
+            h1 {
+                font-family: 'poppins' sans-serif;
+                font-size: 50px;
+                font-weight: 400;
+                color: #9a7438;
+      
+                @media (max-width: 768px) {
+                    text-align: center;
+                    font-size: 32px;
+                }
+            }
+        }
+
+        .container-card {
+            .kartu {
+                .kartugambar1 {
+                    width: 100%;
+                    margin: auto;
+                    border-radius: 5px;
+
+                    @media (max-width: 768px) {
+                        width: 95%;
+                        height: 75%;
+                    }
+
+
+                }
+
+                .slick-next::before,
+                .slick-prev::before {
+                    font-family: "slick";
+                    font-size: 30px;
+                }
+
+                .slick-next {
+                    right: 100px;
+
+                    @media (max-width: 768px) {
+                        right: 50px;
+                    }
+                }
+
+                .slick-prev {
+                    z-index: 1;
+                    left: 100px;
+
+                    @media (max-width: 768px) {
+                        left: 50px;
+                    }
+                }
+
+                .slick-dots {
+                    position: absolute;
+                    /* Make dots absolute for positioning within slides */
+                    bottom: 10px;
+                    /* Adjust vertical positioning */
+                    left: 50%;
+                    /* Center dots horizontally */
+                    transform: translateX(-50%);
+                    /* Center dots precisely */
+                    z-index: 1;
+
+                    /* Ensure dots are above image content */
+                    li {
+                        margin: 0;
+                    }
+                }
+            }
+        }
+        .feature1{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: row;
+            width: 100%;
+            margin-top: 25px;
+            @media (max-width: 768px){
+                 width: 0%;
+                 visibility: hidden;
+                 display: none;
+            }
+            .feature-list11{
+                margin: 20px;
+                @media (max-width: 768px){
+                   visibility: hidden;
+                    width: 0%;
+                }
+                .suroundingarea{
+                    font-size: 18px;   
+                    @media (max-width: 768px){
+                        font-size: 16px;
+                        width: 0%;
+                        visibility: hidden;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,28 +1,32 @@
-import React from 'react'
-import './fasilitas.scss'
+import React from "react";
+import "./fasilitas.scss";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Slider from "react-slick";
-import fasilitasimages from './fasilitas';
-
+import fasilitasimages from "./fasilitas";
 
 const fasilitas = () => {
-    const settings = {
-        dots: true,
-        arrows: true,
-        infinite: true,
-        slidesToShow: 1,
-        slidesToScroll: 1,
-      };
+  const settings = {
+    dots: true,
+    arrows: true,
+    infinite: true,
+    slidesToShow: 3,
+    slidesToScroll: 1,
+    responsive: [
+      {
+        breakpoint: 768,
+        settings: {
+          slidesToShow: 1,
+        },
+      },
+    ],
+  };
   return (
-    <div className='container-fasilitas'>
-        <hr />
-        <div className='judul-fasilitas'>
-            <h1>PREMIUM FACILITY</h1>
-        </div>
-        <div className='container-card'>
-        <div className='kartu'>
-        <Slider {...settings}>
+    <div id="fasilitasapart" className="container-fasilitas">
+      <div className="judul-fasilitas"></div>
+      <div className="container-card">
+        <div className="kartu">
+          <Slider {...settings}>
             {fasilitasimages.map((image, index) => (
               <div>
                 <img
@@ -35,9 +39,9 @@ const fasilitas = () => {
             ))}
           </Slider>
         </div>
-        </div>
+      </div>
     </div>
-  )
-}
+  );
+};
 
 export default fasilitas;

@@ -1,0 +1,33 @@
+{
+    "cards": [
+      
+      
+      {
+        "imagesKey": "AuroraAimages",
+        "title": "Finore 7",
+        "subtitle": "Free PPN",
+        "price": "12 Juta/",
+        "details": {
+          "area": "112m²",
+          "buildingSize": "176m²",
+          "floor": "4+1",
+          "bathrooms": "4+1"
+        },
+       "whatsappLink": "https://api.whatsapp.com/send/?phone=6285215127964&text=Halo%20Marketing%20Summarecon,%20Saya%C2%A0bisa%20minta%20detail%20Promo,%20Brosur,%20dan Katalog%20produk%20terbaru%20Summarecon%20Serpong%20(Finore%207)%20https://marketinggadingserpong.com//&type=phone_number&app_absent=0"
+      },
+      {
+        "imagesKey": "AuroraCimages",
+        "title": "Finore 9",
+        "subtitle": "Free PPN",
+        "price": "15 Juta/",
+        "details": {
+          "area": "144m²",
+          "buildingSize": "229m²",
+          "floor": "4+1",
+          "bathrooms": "4+1"
+        },
+        "whatsappLink": "https://api.whatsapp.com/send/?phone=6285215127964&text=Halo%20Marketing%20Summarecon,%20Saya%C2%A0bisa%20minta%20detail%20Promo,%20Brosur,%20dan Katalog%20produk%20terbaru%20Summarecon%20Serpong%20(Finore%209)%20https://marketinggadingserpong.com//&type=phone_number&app_absent=0"
+      }
+      
+    ]
+  }

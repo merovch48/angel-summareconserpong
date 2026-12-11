@@ -1,0 +1,45 @@
+{
+    "cards": [
+      
+      {
+        "imagesKey": "Bellefont8images",
+        "title": "Bellefont 8",
+        "subtitle": "Free PPN",
+        "price": "19 Juta/",
+        "details": {
+          "area": "128m²",
+          "buildingSize": "192m²",
+          "floor": "4+1",
+          "bathrooms": "4+1"
+        },
+       "whatsappLink": "https://api.whatsapp.com/send/?phone=6285215127964&text=Halo%20Marketing%20Summarecon,%20Saya%C2%A0bisa%20minta%20detail%20Promo,%20Brosur,%20dan Katalog%20produk%20terbaru%20Summarecon%20Serpong%20(Bellefont%208)%20https://marketinggadingserpong.com//&type=phone_number&app_absent=0"
+      },
+      {
+        "imagesKey": "Bellefont10images",
+        "title": "Bellefont 10",
+        "subtitle": "Free PPN",
+        "price": "24 Juta/",
+        "details": {
+          "area": "160m²",
+          "buildingSize": "240m²",
+          "floor": "4+1",
+          "bathrooms": "5+1"
+        },
+       "whatsappLink": "https://api.whatsapp.com/send/?phone=6285215127964&text=Halo%20Marketing%20Summarecon,%20Saya%C2%A0bisa%20minta%20detail%20Promo,%20Brosur,%20dan Katalog%20produk%20terbaru%20Summarecon%20Serpong%20(Bellefont%2010)%20https://marketinggadingserpong.com//&type=phone_number&app_absent=0"
+      },
+      {
+        "imagesKey": "Bellefont12images",
+        "title": "Bellefont 12",
+        "subtitle": "Free PPN",
+        "price": "34 Juta/",
+        "details": {
+          "area": "192m²",
+          "buildingSize": "278m²",
+          "floor": "4+1",
+          "bathrooms": "6+1"
+        },
+        "whatsappLink": "https://api.whatsapp.com/send/?phone=6285215127964&text=Halo%20Marketing%20Summarecon,%20Saya%C2%A0bisa%20minta%20detail%20Promo,%20Brosur,%20dan Katalog%20produk%20terbaru%20Summarecon%20Serpong%20(Bellefont%2012)%20https://marketinggadingserpong.com//&type=phone_number&app_absent=0"
+      }
+      
+    ]
+  }

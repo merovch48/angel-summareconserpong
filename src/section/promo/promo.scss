@@ -86,13 +86,13 @@
       }
     }
     .buttonpenawaran {
-      color: black;
+      color: white;
       margin-top: 30px;
-      background-color: transparent;
+      background-color: #334442;
       width: 50%;
       padding: 15px 30px;
-      border: 1px solid black; /* Add this line for black border */
-      border-color: black;
+      border: 1px solid #334442; /* Add this line for black border */
+      border-color: #334442;
       border-radius: 25px;
       font-size: 16px;
       font-weight: light;
@@ -103,8 +103,9 @@
         width: 70%;
       }
       &:hover {
-        background-color: #334442;
-        color: white;
+        background-color: transparent;
+        border-color: #334442;
+        color: #334442;
       }
     }
   }

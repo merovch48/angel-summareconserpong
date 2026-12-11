@@ -1,87 +1,42 @@
-import React from 'react'
-import "./lokasi1.scss"
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faCheckDouble } from '@fortawesome/free-solid-svg-icons';
-import Mapsimage from "../../media/lokasi.png"
+import React from "react";
+import "./lokasi.scss";
+import lokasiimages from "../../media/Maps_Desktop.webp";
 
 const lokasi = () => {
+  const handleConsultationClick = () => {
+    const whatsappLink =
+      "https://api.whatsapp.com/send/?phone=6285215127964&text=Halo%20Marketing%20Summarecon,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi,%20dan%20Promo%20terbaru%20Summarecon%20(Lokasi)%20https://marketinggadingserpong.com//&type=phone_number&app_absent=0//";
+    window.open(whatsappLink, "_blank");
+  };
   return (
-        <div className='container-maps1'>
-        <div id='lokasi' className='judul1'>
-            LOKASI
+    <div id="Lokasi" className="container-lokasi">
+      <hr color="grey" />
+      <div className="container-judul">
+        <div className="judul-lokasi">
+          <h1>Lokasi </h1>
+          <h2>Summarecon</h2>
+          <h3>Serpong</h3>
+          <div className="deskripsi">
+            <h4>Lokasi yang ideal</h4>
+            <h5>untuk tinggal dan berbisnis</h5>
+            <h6>dengan banyak infrastruktur</h6>
+          </div>
         </div>
-        <div className='google-maps1'>
+        <div className="button-penawaran">
+          <button className="buttonpenawaran" onClick={handleConsultationClick}>
+            Learn More
+          </button>
         </div>
-        <div className='feature1'>
-            <div className='feature-list11'>
-                    <div className='surroundingarea'> 
-                    <FontAwesomeIcon  icon={faCheckDouble } />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;7 Menit ke Prastya Mulya University</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke Atma Jaya University</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke Binus University</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke Al-Azhar BSD School</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke Pelita Harapan University</span>
-                    </div>
-            </div>
-            <div className='feature-list11'>
-                    <div className='surroundingarea'> 
-                    <FontAwesomeIcon icon={faCheckDouble } />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;5 Menit ke Mitra Keluarga Hospital</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke Eka Hospital</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke Columbia Asia BSD</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;15 Menit ke Mayapada Hospital</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;15 Menit ke RS Hermina Serpong</span>
-                    </div>
-                </div>
-                <div className='feature-list11'>
-                <div className='surroundingarea'> 
-                    <FontAwesomeIcon icon={faCheckDouble } />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke Ocean Park BSD</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke Living World</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke The Breeze BSD</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke Teras Kota</span>
-                    </div>
-                    <div className='surroundingarea'>
-                    <FontAwesomeIcon icon={faCheckDouble} />
-                    <span style={{color:'black'}}>&nbsp;&nbsp;10 Menit ke Taman Kota</span>
-                    </div>
-                </div>
-        </div>
+      </div>
+      <div id="lokasi" className="lokasi">
+        <img
+          className="lokasi-tallasa"
+          src={lokasiimages}
+          alt="hardsell-summarecon-serpong"
+        />
+      </div>
     </div>
-  )
-}
+  );
+};
 
 export default lokasi;

@@ -10,7 +10,7 @@
         display: flex;
         align-content: center;
         justify-content: center;
-        //margin-bottom: 2%;
+        margin-top: 20px;
         h1 {
           font-family: 'poppins';
           font-size: 50px;
@@ -24,11 +24,16 @@
     }
 }
 .container-card{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  text-align: center;
     .kartu{
+      width: 90%;
         .kartugambar1{
-            width: 90%;
+            width: 100%;
             margin: auto;
-            border-radius: 15px;
+            border-radius: 10px;
             
         }
         .slick-next::before,

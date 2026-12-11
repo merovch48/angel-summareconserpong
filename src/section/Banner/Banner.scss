@@ -1,12 +1,13 @@
 .background-container {
-    background-image: url("../../media/SMS\ Header\ Landscape\ \(1\).jpg"); /* Replace with your desktop image URL */
+    background-image: url("../../media/Desktop_SMS.webp"); /* Replace with your desktop image URL */
     background-size: cover;
     background-position: center;
     height: 100vh;
+    border-radius: 0px 0px 50px 50px;
     @media (max-width: 768px) {
       /* Adjust breakpoint as needed */
-      background-image: url("../../media/Sms\ mobile.png"); /* Replace with your mobile image URL */
-      height: 70vh;
+      background-image: url("../../media/Mobile_SMS.webp"); /* Replace with your mobile image URL */
+      height: 90vh;
       
     }
   }
